@@ -1,136 +1,135 @@
  <div align="center">
 
-  <img src="public/niyin-mark.svg" alt="Niyin Logo" width="100" />
+  <img src="public/niyin-mark.svg" alt="Логотип Niyin" width="100" />
 
   # Niyin Launcher
 
-  **Your apps. One home.**
+  **Твои приложения. В одном месте.**
 
-  A calm, customizable desktop library for everything you use every day.
+  Минималистичная и настраиваемая библиотека игр и приложений для Windows.
 
   <p>
-    <img src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square&logo=windows" />
+    <img src="https://img.shields.io/badge/платформа-Windows-0078D4?style=flat-square&logo=windows" />
     <img src="https://img.shields.io/badge/Tauri-2-FFC131?style=flat-square&logo=tauri&logoColor=white" />
     <img src="https://img.shields.io/badge/React-TypeScript-3178C6?style=flat-square&logo=react" />
     <img src="https://img.shields.io/badge/Rust-native-000000?style=flat-square&logo=rust" />
-    <img src="https://img.shields.io/badge/status-in%20development-orange?style=flat-square" />
+    <img src="https://img.shields.io/badge/статус-в%20разработке-orange?style=flat-square" />
   </p>
 
-  [Features](#-features) · [Installation](#-installation) · [Development](#-development) · [Русский](#-русский)
+  **[Возможности](#-возможности) · [Установка](#-установка) · [Разработка](#-разработка) · [Структура](#-структура-проекта)**
 
 </div>
 
 ---
 
-## Overview
+## О проекте
 
-**Niyin Launcher** is a lightweight desktop application that brings your games, tools, and everyday programs together in one organized space.
+**Niyin Launcher** — настольное приложение, которое объединяет игры, инструменты и повседневные программы в единую удобную библиотеку.
 
-Instead of navigating through folders, desktop shortcuts, and scattered launchers, Niyin gives you a single place to manage everything you have installed.
+Вместо поиска по папкам, рабочему столу и многочисленным ярлыкам ты получаешь одно пространство, в котором можно управлять всеми установленными приложениями.
 
-Discover applications automatically, add your own executables, organize your library, customize its appearance, and keep track of how you use your apps.
+Находи программы автоматически, добавляй собственные исполняемые файлы, организовывай библиотеку под себя, настраивай внешний вид и следи за использованием приложений.
 
-No unnecessary complexity. Just your apps, organized your way.
+Никакой лишней сложности. Только твои приложения, собранные в одном месте.
 
-## ✨ Features
+## ✨ Возможности
 
-| Feature | Description |
+| Возможность | Описание |
 |---|---|
-| **Unified Library** | Keep all your games and applications in one searchable place. |
-| **Quick Access** | Pin up to five frequently used apps to your sidebar. |
-| **App Discovery** | Scan Windows for installed applications or add `.exe` files manually. |
-| **Custom Organization** | Create a personal library with categories, favorites, and recent activity. |
-| **App Customization** | Edit names, descriptions, categories, icons, and backgrounds. |
-| **Usage Tracking** | Monitor launches, active sessions, and time spent in applications. |
-| **Personalization** | Switch between dark and light themes and choose your accent color. |
-| **Startup Management** | Configure automatic startup for Niyin and individual applications. |
+| **Единая библиотека** | Все игры и приложения в одном месте с удобным поиском. |
+| **Быстрый доступ** | Закрепление до пяти часто используемых приложений на боковой панели. |
+| **Поиск приложений** | Автоматическое сканирование установленных программ или ручное добавление `.exe`-файлов. |
+| **Организация библиотеки** | Категории, избранное и недавно использованные приложения. |
+| **Настройка приложений** | Изменение названий, описаний, категорий, иконок и фоновых изображений. |
+| **Статистика использования** | Отслеживание запусков, активных сессий и времени работы в приложениях. |
+| **Персонализация** | Светлая и тёмная темы, а также настройка акцентного цвета. |
+| **Управление автозапуском** | Возможность настроить автоматический запуск Niyin и отдельных приложений вместе с Windows. |
 
-## 🖥️ Interface
+## 🖥️ Интерфейс
 
-<!-- Add screenshots here -->
+<!-- Здесь можно разместить скриншоты приложения -->
 <!--
 <div align="center">
-  <img src="screenshots/library.png" width="85%" alt="Niyin Library" />
-  <br />
-  <em>Your entire application library in one place.</em>
+  <img src="screenshots/library.png" width="85%" alt="Главный экран Niyin" />
+  <p><i>Вся библиотека приложений в одном месте.</i></p>
 </div>
 -->
 
-*Application screenshots coming soon.*
+*Скриншоты приложения появятся здесь.*
 
-## 📦 Installation
+## 📦 Установка
 
-Download the latest version from the project's **[GitHub Releases](../../releases)** page.
+Скачай последнюю версию приложения со страницы **[GitHub Releases](../../releases)**.
 
-Choose the installer that suits your needs:
+Доступны два варианта установщика:
 
-- **`.exe`** — standard Windows installer.
-- **`.msi`** — Windows Installer package.
+- **`.exe`** — стандартный установщик Windows.
+- **`.msi`** — пакет установки Windows Installer.
 
-### System requirements
+### Системные требования
 
-- Windows 10 or later.
-- 64-bit Windows environment.
+- Windows 10 или новее.
+- 64-разрядная версия Windows.
 
-## 🛠️ Development
+## 🛠️ Разработка
 
-Niyin is built with a combination of modern web technologies and native Windows integration.
+Niyin создаётся с использованием современных веб-технологий и нативных возможностей Windows.
 
-### Tech stack
+### Технологический стек
 
-| Technology | Purpose |
+| Технология | Назначение |
 |---|---|
-| [React](https://react.dev/) | User interface |
-| [TypeScript](https://www.typescriptlang.org/) | Type-safe application logic |
-| [Tauri 2](https://v2.tauri.app/) | Desktop application framework |
-| [Rust](https://www.rust-lang.org/) | Native functionality and system integration |
-| [Vite](https://vite.dev/) | Development server and frontend tooling |
+| [React](https://react.dev/) | Разработка пользовательского интерфейса |
+| [TypeScript](https://www.typescriptlang.org/) | Типизация и логика приложения |
+| [Tauri 2](https://v2.tauri.app/) | Создание настольного приложения |
+| [Rust](https://www.rust-lang.org/) | Нативная функциональность и взаимодействие с системой |
+| [Vite](https://vite.dev/) | Инструменты сборки и разработки |
 
-### Prerequisites
+### Необходимые инструменты
 
-Before running the project, make sure you have:
+Перед запуском проекта установи:
 
 - [Node.js](https://nodejs.org/)
 - npm
 - [Rust](https://www.rust-lang.org/tools/install)
-- [Tauri prerequisites for Windows](https://v2.tauri.app/start/prerequisites/)
+- [Необходимые компоненты Tauri для Windows](https://v2.tauri.app/start/prerequisites/)
 
-### Run locally
+### Локальный запуск
 
-Clone the repository:
+Клонируй репозиторий:
 
 ```bash
 git clone <repository-url>
 cd niyin
 ```
 
-Install dependencies:
+Установи зависимости:
 
 ```bash
 npm install
 ```
 
-Start the development environment:
+Запусти приложение в режиме разработки:
 
 ```bash
 npm run tauri dev
 ```
 
-### Build
+### Сборка приложения
 
-Create a production build and Windows installers:
+Для создания готовой версии приложения и установщиков Windows выполни:
 
 ```bash
 npm run tauri build
 ```
 
-The generated installers will be available in:
+Собранные установщики будут находиться в директории:
 
 ```text
 src-tauri/target/release/bundle/
 ```
 
-## 📁 Project Structure
+## 📁 Структура проекта
 
 ```text
 niyin/
@@ -139,68 +138,45 @@ niyin/
 │   └── niyin-mark.svg
 │
 ├── src/
-│   ├── components/        # UI components and shared elements
+│   ├── components/        # Компоненты интерфейса
 │   ├── features/
-│   │   └── library/       # Application library logic
-│   ├── hooks/             # Reusable React hooks
-│   └── App.tsx            # Main application composition
+│   │   └── library/       # Логика и типы библиотеки приложений
+│   ├── hooks/             # Переиспользуемые React-хуки
+│   └── App.tsx            # Основная композиция приложения
 │
 ├── src-tauri/
-│   ├── src/               # Rust commands and native integration
-│   ├── icons/             # Application icons
-│   └── tauri.conf.json    # Tauri configuration
+│   ├── src/               # Rust-команды и системная интеграция
+│   ├── icons/             # Иконки приложения
+│   └── tauri.conf.json    # Конфигурация Tauri
 │
 └── package.json
 ```
 
-## 🗺️ Roadmap
+## 🗺️ Планы развития
 
-Niyin is an evolving project. The long-term goal is to create a comfortable, unified environment for managing everyday desktop applications.
+Niyin продолжает развиваться. Главная цель проекта — создать единое и удобное пространство для управления повседневными приложениями на компьютере.
 
-- [x] Core application library
-- [x] Manual application importing
-- [x] Application categories and favorites
-- [x] Theme customization
-- [x] Quick access sidebar
-- [x] Application launch tracking
-- [ ] Further library customization
-- [ ] Additional application discovery options
-- [ ] More usage statistics and insights
-- [ ] Expanded desktop workflows
-
-## 🇷🇺 Русский
-
-**Niyin Launcher** — минималистичная библиотека игр и приложений для Windows.
-
-Соберите все свои программы в одном месте: находите установленные приложения, добавляйте собственные `.exe`-файлы, распределяйте их по категориям, закрепляйте избранное и запускайте в один клик.
-
-Настраивайте внешний вид библиотеки, отслеживайте время использования приложений и управляйте автозапуском.
-
-**Niyin — это не очередной лаунчер для игр. Это единое пространство для всего, чем вы пользуетесь на компьютере.**
-
-### Основные возможности
-
-- Единая библиотека игр и приложений.
-- Автоматический поиск установленных программ.
-- Ручное добавление `.exe`-файлов.
-- Категории, избранное и быстрый доступ.
-- Настройка названий, описаний и оформления приложений.
-- Статистика запусков и времени использования.
-- Светлая и тёмная темы, настройка акцентного цвета.
-- Управление автозапуском.
-
-### Технологии
-
-React · TypeScript · Tauri 2 · Rust · Vite
+- [x] Базовая библиотека приложений
+- [x] Ручное добавление программ
+- [x] Категории и избранное
+- [x] Настройка тем оформления
+- [x] Боковая панель быстрого доступа
+- [x] Отслеживание запусков приложений
+- [ ] Расширенные возможности настройки библиотеки
+- [ ] Дополнительные способы поиска приложений
+- [ ] Расширенная статистика использования
+- [ ] Новые инструменты для организации рабочего пространства
 
 ---
 
 <div align="center">
 
+  <img src="public/niyin-mark.svg" alt="Niyin" width="48" />
+
   **Niyin Launcher**
 
-  *Your apps. One home.*
+  *Твои приложения. В одном месте.*
 
-  Made with care.
+  Создано с вниманием к деталям.
 
 </div>
