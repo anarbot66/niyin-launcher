@@ -13,7 +13,6 @@
     <img src="https://img.shields.io/badge/Tauri-2-FFC131?style=flat-square&logo=tauri&logoColor=white" />
     <img src="https://img.shields.io/badge/React-TypeScript-3178C6?style=flat-square&logo=react" />
     <img src="https://img.shields.io/badge/Rust-native-000000?style=flat-square&logo=rust" />
-    <img src="https://img.shields.io/badge/статус-в%20разработке-orange?style=flat-square" />
   </p>
 
   **[Возможности](#-возможности) · [Установка](#-установка) · [Разработка](#-разработка) · [Структура](#-структура-проекта)**
